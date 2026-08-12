@@ -1,0 +1,67 @@
+.aviso { 
+    display: none; 
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 10px;
+}
+.aviso.error { 
+    display: block; 
+    color: #b00020; 
+    background-color: pink;
+}
+.aviso.exito { 
+    display: block; 
+    color: #1b7f3b; 
+    background-color: beige;
+}
+
+body {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    color: black;
+}
+
+header h1 {
+    color: orangered;
+    border-bottom: 2px solid coral;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 8px;
+}
+
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+button {
+    background-color: orange;
+    color: white;
+    padding: 10px 15px;
+    font-size: 18px;
+    width: 100%;
+}
+
+button:hover {
+    background-color:orangered;
+}
+
+footer {
+    font-size: 12px;
+    text-align: center;
+    padding-top: 15px;
+}
